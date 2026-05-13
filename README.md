@@ -1,4 +1,4 @@
-# Lokesh Warachari — Web Developer & Automation Engineer
+# Lokeshwarachari — Web Developer & Automation Engineer
 
 Computer Science student focused on web development and automation.
 Currently building projects at the intersection of AI and practical tooling.
